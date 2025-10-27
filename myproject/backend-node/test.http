@@ -1,0 +1,25 @@
+### Signup
+POST http://localhost:8000/auth/signup
+Content-Type: application/json
+
+{
+  "username": "vhuyi",
+  "first_name": "Zolani",
+  "last_name": "Mathada",
+  "contact_number": "0789456123",
+  "address": "123 Main St, Cape Town",
+  "email": "zwivhuya1@gmail.com",
+  "password": "1234567"
+  
+}
+
+### Login
+POST http://localhost:8000/auth/login
+Content-Type: application/json
+
+{
+  "username": "Khano",
+  "email": "zwivhuya@1.com",
+  "password": "1234567"
+}
+
